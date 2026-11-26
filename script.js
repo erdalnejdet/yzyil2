@@ -33,7 +33,6 @@
       event.preventDefault();
       var name = form.querySelector('[name="name"]');
       var phone = form.querySelector('[name="phone"]');
-      var kvkk = form.querySelector('[name="kvkk"]');
       var website = form.querySelector('[name="website"]');
       var valid = true;
 
@@ -53,10 +52,6 @@
         valid = false;
         phone.closest(".field").classList.add("has-error");
         form.querySelector('[data-error-for="phone"]').textContent = "Geçerli bir telefon numarası girin.";
-      }
-      if (!kvkk.checked) {
-        valid = false;
-        form.querySelector('[data-error-for="kvkk"]').textContent = "Devam etmek için onayı işaretleyin.";
       }
       if (website && website.value.trim()) return;
       if (!valid) return;
