@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
+  <script>document.documentElement.classList.add("js");</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Op. Dr. Aykut Çelik | Ortopedi ve Travmatoloji – Pendik Yüzyıl Hastanesi</title>
@@ -9,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,620&family=Outfit:wght@360;460;560;640&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
   <a class="skip-link" href="#icerik">İçeriğe geç</a>
@@ -69,15 +70,26 @@
     <section class="band" aria-label="Kısa bilgiler">
       <div class="wrap band__row">
         <p>İlgi alanı</p>
-        <ul>
-          <li>Kalça ve diz protezi</li>
-          <li>Omuz protezi</li>
-          <li>Spor travmatolojisi</li>
-          <li>Çapraz bağ</li>
-          <li>Menisküs</li>
-          <li>Omuz kas yırtığı</li>
-          <li>Kireçlenme</li>
-        </ul>
+        <div class="marquee">
+          <ul>
+            <li>Kalça ve diz protezi</li>
+            <li>Omuz protezi</li>
+            <li>Spor travmatolojisi</li>
+            <li>Çapraz bağ</li>
+            <li>Menisküs</li>
+            <li>Omuz kas yırtığı</li>
+            <li>Kireçlenme</li>
+          </ul>
+          <ul aria-hidden="true">
+            <li>Kalça ve diz protezi</li>
+            <li>Omuz protezi</li>
+            <li>Spor travmatolojisi</li>
+            <li>Çapraz bağ</li>
+            <li>Menisküs</li>
+            <li>Omuz kas yırtığı</li>
+            <li>Kireçlenme</li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -316,6 +328,6 @@
     <a href="tel:+902163975900">Ara</a>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>
