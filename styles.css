@@ -11,7 +11,7 @@
   --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
   --sans: "Outfit", "Avenir Next", sans-serif;
   --pad: 22px;
-  --header: 92px;
+  --header: 76px;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -83,7 +83,7 @@ button { cursor: pointer; }
 .site-header.is-scrolled { border-bottom-color: var(--line); }
 .header__inner { min-height: var(--header); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { display: flex; align-items: center; }
-.brand img { height: 78px; width: auto; }
+.brand img { height: 48px; width: auto; }
 .header__actions { display: flex; align-items: center; gap: 10px; }
 .header__phone { display: none; font-weight: 560; font-size: 0.95rem; }
 .nav-toggle {
@@ -294,8 +294,8 @@ button { cursor: pointer; }
 }
 
 @media (max-width: 859px) {
-  :root { --header: 80px; }
-  .brand img { height: 64px; }
+  :root { --header: 68px; }
+  .brand img { height: 40px; }
   .hero__actions { flex-direction: column; }
   .hero__actions .btn { width: 100%; }
 }
